@@ -42,7 +42,7 @@ I'm an MSc IT student passionate about web development and building practical ap
 
 ## 🤝 Connect With Me
 
-- GitHub: https://github.com/chirayu-dev
+- GitHub: https://github.com/chirayuchavda
 
 ---
 
